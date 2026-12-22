@@ -52,8 +52,7 @@ frame handling.
 
 ## Paper Framing
 
-A credible paper contribution should not claim that the current learned layer already
-solves degradation. The stronger framing is:
+Contribution . 
 
 > We introduce an interpretable degradation-aware fusion pipeline and a learned
 > reliability-ablation framework for cross-domain UAV navigation. Initial results
